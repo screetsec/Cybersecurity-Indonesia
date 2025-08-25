@@ -7,6 +7,7 @@ ________________________________________________________________________________
 ## Content
 * [Introduce Cyber Security](#Introduce-Cyber-Security)
 * [Cyber Security Awareness](#Cyber-Security-Awareness)
+* [Linux Fundamentals](#linux-fundamentals)
 * [Web Application Hacking/Security](#web-application-hackingsecurity)
   * [Local File Inclusion](#local-file-inclusion)
   * [Open Redirect](#open-redirect)
@@ -58,6 +59,13 @@ ________________________________________________________________________________
 
 ------
 
+## Linux Fundamentals
+- [Linux Fundamentals (Playlist)](https://www.youtube.com/watch?v=cKXqb6OU9SY&list=PLKtXvBrnqbnwomiUnrmnw5cHDXSIn_MU0) - Ethical Hacking Indonesia
+- [Navigasi File System & Command Dasar](https://www.youtube.com/watch?v=cKXqb6OU9SY&list=PLKtXvBrnqbnwomiUnrmnw5cHDXSIn_MU0&index=1) - Ethical Hacking Indonesia
+- [Permission, Ownership, dan chmod/chown](https://www.youtube.com/watch?v=z5gKB5oHvpU&list=PLKtXvBrnqbnwomiUnrmnw5cHDXSIn_MU0&index=2) - Ethical Hacking Indonesia
+- [User, Group, sudo, dan Privilege Escalation Dasar](https://www.youtube.com/watch?v=zyrVziU5uaA&list=PLKtXvBrnqbnwomiUnrmnw5cHDXSIn_MU0&index=3) - Ethical Hacking Indonesia
+- [Process Management: ps, top/htop, kill, nice](https://www.youtube.com/watch?v=3o59gMJ_uBU&list=PLKtXvBrnqbnwomiUnrmnw5cHDXSIn_MU0&index=4) - Ethical Hacking Indonesia
+
 ## Web Application Hacking/Security
 - [Pengenalan Web Application Security](https://www.youtube.com/watch?v=Mz3u2v-Y5pU) - Surabaya Hacker Link
 - [Buku Web Application Security Indonesia](https://www.youtube.com/watch?v=c-cO8Cr6HIs) - Semi Yulianto
@@ -86,7 +94,7 @@ ________________________________________________________________________________
 - [Web Security - Konsep XSS (Cross Site Scripting)](https://www.youtube.com/watch?v=RkTrT437MP0) - Cyber Security IPB
 - [Mengenal Lebih Dalam XSS (Cross-site Scripting)](https://www.youtube.com/watch?v=v6WVZHAB_gQ) - Surabaya Hacker Link
 - [Tips Hunting mencari XSS (Cross-site Scripting)](https://youtu.be/caSQisDxboE) - Rando Channel
-- [Pengenalan Tools XSStrike Untuk Mencari Bug XSS](https://www.youtube.com/watch?v=NBCI5pAVEUQ) - Ethical Hacking Indonesia
+- [Pengenalan Tools XSStrike Untuk Mencari Bug XSS](https://youtu.be/s9Y8ymud9u8) - Ethical Hacking Indonesia
 - [DVWA - Serangan Cross-Site Scripting (XSS) Reflected, Stored & DOM + Solusi](https://www.youtube.com/watch?v=ElTBEOMGwPc) - Ngoding Coding
 - [Mencuri Cookies Menggunakan Serangan Cross Site Scripting Stored (XSS Stored)](https://www.youtube.com/watch?v=ibnVWCCtsHU) - Ayz Channel
 - [Mengidentifikasi serangan XSS](https://youtu.be/Dy6_QVxgkUo?t=1336) -  Ando Rumampuk on Orang Siber Channel
